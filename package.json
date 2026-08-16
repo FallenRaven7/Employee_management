@@ -1,0 +1,15 @@
+{
+  "name": "curd-project",
+  "version": "1.0.0",
+  "description": "Full-stack CRUD application with React frontend and Express backend",
+  "scripts": {
+    "dev": "npm run dev --workspace=Employee_management & npm run dev --workspace=backend",
+    "backend": "npm run dev --workspace=backend",
+    "frontend": "npm run dev --workspace=Employee_management",
+    "install-all": "npm install && npm install --workspace=backend && npm install --workspace=Employee_management"
+  },
+  "workspaces": [
+    "backend",
+    "Employee_management"
+  ]
+}
